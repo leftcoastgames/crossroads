@@ -1,0 +1,15 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local-only machine config
+.vscode/settings.json
+
+# Secrets never enter the repo (universal secret law)
+.env
+deploy.local.json
+
+# Obsidian UI state (machine-local)
+.obsidian/workspace.json
