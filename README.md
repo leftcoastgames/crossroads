@@ -2,7 +2,7 @@
 
 The crossroads vault — an Obsidian vault of personal worldbuilding notes
 (`lorebook/`, `pages/`, `scans/`, `thumbnails/`) plus the Python tooling
-that maintains it (`scripts/`, `auto_link_vault.py`, `extract_lorebook.py`,
+that maintains it (the `scripts/` dir: `auto_link_vault.py`, `extract_lorebook.py`,
 `reset_keys.py`, `strip_links.py`).
 
 The vault content is original writing and art by Corey Dunaway. `scans/` is
