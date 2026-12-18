@@ -10,6 +10,3 @@ Thumbs.db
 # Secrets never enter the repo (universal secret law)
 .env
 deploy.local.json
-
-# Obsidian UI state (machine-local)
-.obsidian/workspace.json
