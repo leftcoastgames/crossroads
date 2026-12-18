@@ -1,8 +1,10 @@
-# current_plan.md — crossroads
+# Current plan — retired
 
-No active plan — this repo sits in the speculative lane. If work resumes,
-the plan gets written here first, then the code.
+Activity lives in the issue tracker:
+https://github.com/leftcoastgames/crossroads/issues (`gh issue list` /
+`gh issue view`). The horizon lives in `docs/ROADMAP.md`.
 
-## In flight (2026-12-15)
+This file is kept as a stable pointer so old references land somewhere
+true. Never record activity here — open or update an issue instead
+(AGENTS.md §1/§6; ruled 2026-12-18).
 
-- The LCG standards adoption (licensing, CI, the docs/ memory set).
