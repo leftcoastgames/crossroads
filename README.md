@@ -2,7 +2,7 @@
 
 The crossroads worldbuilding repo — personal worldbuilding notes in
 plain markdown (`lorebook/`, `pages/`, `scans/`, `thumbnails/`) plus the
-Python tooling that maintains them (the `scripts/` dir:
+Python tooling that maintains them (the `tools/` dir:
 `auto_link_vault.py`, `extract_lorebook.py`,
 `reset_keys.py`, `strip_links.py`).
 
@@ -14,7 +14,7 @@ ships here.
 
 - `pages/`, `lorebook/` — the prose
 - `scans/`, `thumbnails/` — original art (empty today, mine when they land)
-- `scripts/` + the root `.py` tools — repo maintenance
+- `tools/` + the root `.py` tools — repo maintenance
 - `docs/` — the memory bank (instructions, plans, log, decisions)
 
 ## Credits
