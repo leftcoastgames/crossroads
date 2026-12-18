@@ -10,3 +10,16 @@ Thumbs.db
 # Secrets never enter the repo (universal secret law)
 .env
 deploy.local.json
+nohup.out
+*.log
+__pycache__/
+*.pyc
+.coverage
+.coverage.*
+coverage.xml
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+htmlcov/
