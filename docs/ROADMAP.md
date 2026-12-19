@@ -14,6 +14,7 @@ checks off (`[x]`) in that same PR.
 ## Now
 
 - [x] migrate to the tracker: this ROADMAP, the issues, the stub (#3)
+- [x] the universal gates: the markdown gate, the docs map, the manifest (#5)
 
 ## Next
 
